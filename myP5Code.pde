@@ -9,11 +9,16 @@ void setup() {
 void draw(){
   fill(255,255,255);
   strokeWeight(1);
+  
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
-
-  
+  //fill()
+ellipse(200,150,75,75);
+ellipse(200,150,25,35);
+line(20,375,20,35);
+line(20,375,375,375);
+line(375,35,375,375);
+line(20,30,375,35);
 
 }
 
